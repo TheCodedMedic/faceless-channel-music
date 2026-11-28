@@ -28,18 +28,15 @@ Organised by narrative use so creators and editors can quickly drop the right em
    ```
 2. **Copy into your channel:**
    Copy the folders into your channel's Drive music folder or directly into your editing software (Premiere, DaVinci Resolve, Final Cut).
-3. **Uncompressed WAV Masters:**
-   The repository contains 320 kbps MP3 files for fast syncing and lightweight repository storage. If you need 48 kHz 24-bit uncompressed WAV masters, download the per-folder zip archives from the [v1.0 GitHub Release](https://github.com/TheCodedMedic/faceless-channel-music/releases/tag/v1.0).
 
 ---
 
 ## Technical Specifications
 
-* **Repository Audio:** 320 kbps MP3, 48 kHz, Stereo.
-* **Master Audio (in Releases):** 24-bit WAV, 48 kHz, Stereo, True Peak limited to -1.0 dBFS.
+* **Format:** High-bitrate MP3 (320 kbps, 48 kHz, Stereo, metadata stripped with `-map_metadata -1`).
 * **Midrange Clearance:** Carefully equalized to leave room between 300 Hz and 3,000 Hz for voiceover narration.
 * **Vocal-Free:** 100% instrumental (no lyrics, vocal chops, or spoken words).
-* **Machine-Readable Metadata:** Full BPM, key, loudness (LUFS), energy curve, and mood tags are documented in [`catalog.json`](./catalog.json).
+* **Machine-Readable Metadata:** Full BPM, key, duration, loudness (LUFS), energy curve, and mood tags are documented in [`catalog.json`](./catalog.json).
 
 ---
 
